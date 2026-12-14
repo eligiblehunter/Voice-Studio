@@ -33,7 +33,7 @@ def synthesize(text: str, mode: str = "tts", voice_description: str = "", refere
         if not reference_audio or not Path(reference_audio).is_file():
             raise ValueError("Unggah file sampel suara yang valid.")
         # VoxCPM2 model card uses prompt_wav_path for reference-voice conditioning.
-        kwargs["prompt_wav_path"] = reference_audio
+        kwargs["reference_wav_path"] = reference_audio
     model = get_model()
     wav = model.generate(**kwargs)
     output = OUTPUT_DIR / "voice_studio_output.wav"
