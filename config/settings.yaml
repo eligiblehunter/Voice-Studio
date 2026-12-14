@@ -1,0 +1,13 @@
+project:
+  name: "Temanggung Voice Studio"
+  version: "0.1.0"
+  language_default: "id"
+  output_dir: "outputs"
+model:
+  repo_id: "openbmb/VoxCPM2"
+  load_denoiser: false
+  cfg_value: 2.0
+  inference_timesteps: 10
+  seed: 42
+safety:
+  require_voice_consent: true
