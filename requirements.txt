@@ -1,0 +1,6 @@
+# Temanggung Voice Studio
+voxcpm
+gradio>=5.0
+soundfile
+numpy
+PyYAML
